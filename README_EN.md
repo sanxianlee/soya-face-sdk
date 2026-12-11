@@ -33,4 +33,4 @@ Detection ≈ 37 ms, alignment + recognition ≈ 35 ms (≈ 15 ms on RK3576). 5-
 - Email: sanxian.li@qq.com
 - Web: [www.soya-ai.com](https://www.soya-ai.com/face-hero/?utm_source=github&utm_medium=readme_en&utm_campaign=face)
 
-SOYA AI (MEGO AI), Guangzhou, China. Docs and samples only; the SDK binary and models are licensed per device.
+SOYA AI is a computer-vision and edge-AI company based in Guangzhou, China. Our in-house algorithms (face, dish, product recognition, kitchen monitoring, hand inspection, food-waste detection) run at 1,000+ customer sites across canteens, retail and food-safety supervision. Docs and samples only; the SDK binary and models are licensed per device.
